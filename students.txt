@@ -1,0 +1,7 @@
+Student Registration Details
+
+1. Rakesh - 101 - Technical Fest
+2. Deepa - 102 - Cultural Fest
+3. Ajay - 103 - Sports Day
+4. Nishu - 104 - Technical Fest
+5. mahadevu - 105 - Cultural Fest
