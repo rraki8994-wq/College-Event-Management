@@ -1,0 +1,5 @@
+4. Workshop
+   Description: Web development workshop.
+
+5. Science Exhibition
+   Description: Student science project exhibition.
